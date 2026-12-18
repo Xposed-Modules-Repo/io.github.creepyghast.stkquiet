@@ -1,0 +1,1 @@
+针对 HyperOS 的 STK 弹窗、振动和提示音拦截，可选过滤 0 级短信弹窗。需要 LSPosed API 102。
